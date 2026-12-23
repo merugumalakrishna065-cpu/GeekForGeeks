@@ -22,18 +22,17 @@ Explanation: The terms are 10, 20, 30, and so on. Each term is 10 more than the 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.01 s  
+**Runtime:** 0.02 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-23T05:27:52.093Z  
+**Submitted:** 2026-12-23T05:29:08.481Z  
 
 ```py
 a = int(input());
 d = int(input());
 n = int(input());
 
-c = n-1;
-e = c*d;
-print(a+e)
+c = a + (n-1)*d;
+print(c)
 ```
 
 ---
