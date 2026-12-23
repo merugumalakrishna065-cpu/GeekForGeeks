@@ -36,9 +36,9 @@ Hence, the output is true true false false.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.01 s  
+**Runtime:** 0.02 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-23T05:02:04.229Z  
+**Submitted:** 2026-12-23T05:16:16.104Z  
 
 ```py
 x = input().strip().lower() == "true"
