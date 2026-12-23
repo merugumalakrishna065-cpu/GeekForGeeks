@@ -22,12 +22,12 @@ Output: 8
 **Language:** Python  
 **Runtime:** 0.02 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-23T05:31:27.379Z  
+**Submitted:** 2026-12-23T05:32:53.674Z  
 
 ```py
 n = int(input());
 a = str(n);
-print(a[-1:])
+print(a[-1])
 ```
 
 ---
