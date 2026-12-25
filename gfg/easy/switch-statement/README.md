@@ -32,18 +32,19 @@ Output: Unknown
 **Language:** Python  
 **Runtime:** 0.02 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-25T03:29:45.538Z  
+**Submitted:** 2026-12-25T03:33:07.035Z  
 
 ```py
 n = int(input())
-if(n==1):
-    print("Stop");
-elif(n==2):
-    print("Standby");
-elif(n==3):
-    print("Go");
-else:
-    print("Unknown")
+match n:
+    case 1:
+        print("Stop")
+    case 2:
+        print("Standby")
+    case 3:
+        print("Go")
+    case _:
+        print("Unknown")
 ```
 
 ---
