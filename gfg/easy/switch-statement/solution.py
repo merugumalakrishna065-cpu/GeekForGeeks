@@ -1,9 +1,10 @@
 n = int(input())
-if(n==1):
-    print("Stop");
-elif(n==2):
-    print("Standby");
-elif(n==3):
-    print("Go");
-else:
-    print("Unknown")
+match n:
+    case 1:
+        print("Stop")
+    case 2:
+        print("Standby")
+    case 3:
+        print("Go")
+    case _:
+        print("Unknown")
