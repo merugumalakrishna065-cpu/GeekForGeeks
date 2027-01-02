@@ -25,29 +25,25 @@ Explanation: There is no subarray where the maximum is at least 5 and at most 7.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.37 s  
+**Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2027-01-02T12:35:41.139Z  
+**Submitted:** 2027-01-02T12:35:57.840Z  
 
 ```java
 class Solution {
     public int countSubarrays(int[] arr, int l, int r) {
         return count(arr, r) - count(arr, l - 1);
     }
-
     public int count(int[] arr, int k) {
         int count = 0;
         int left = 0;
-
         for (int right = 0; right < arr.length; right++) {
 
             if (arr[right] > k) {
                 left = right + 1;
             }
-
             count += right - left + 1;
         }
-
         return count;
     }
 }
